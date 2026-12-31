@@ -1,0 +1,19 @@
+target_id,paper_location,claim_or_series,method,release,source_script,command,output_path,sample,units,published,observed,tolerance,status,evidence,notes
+table_1,Table 1,Full exhibit,as_deposited,article_2017,,,,,,,,,blocked,,No author code or survey deposit located.
+table_1,Table 1,Full exhibit,published_only,article_2017,,,,,,,,,not_attempted,,
+table_2,Table 2,Full exhibit,as_deposited,article_2017,,,,,,,,,blocked,,No author code or survey deposit located.
+table_2,Table 2,Full exhibit,published_only,article_2017,,,,,,,,,not_attempted,,
+table_3a,Table 3A,Full exhibit,as_deposited,article_2017,,,,,,,,,blocked,,No author code or survey deposit located.
+table_3a,Table 3A,Selected printed cells only,published_only,article_2017,reproduction/inventory.R,./reproduction/run.sh,,,,,,,not_attempted,reproduction/published/priebe-groups.csv | reproduction/published/priebe-vote.csv,Transcribed for arithmetic checks. Underlying models not rerun.
+table_3b,Table 3B,Full exhibit,as_deposited,article_2017,,,,,,,,,blocked,,No author code or survey deposit located.
+table_3b,Table 3B,Selected printed cells only,published_only,article_2017,reproduction/inventory.R,./reproduction/run.sh,,,,,,,not_attempted,reproduction/published/priebe-groups.csv,Transcribed for arithmetic checks. Underlying models not rerun.
+table_4,Table 4,Full exhibit,as_deposited,article_2017,,,,,,,,,blocked,,No author code or survey deposit located.
+table_4,Table 4,Selected printed cells only,published_only,article_2017,reproduction/inventory.R,./reproduction/run.sh,,,,,,,not_attempted,reproduction/published/priebe-vote.csv | reproduction/published/priebe-caste.csv | reproduction/published/priebe-odds.csv,Transcribed for arithmetic checks. Underlying models not rerun.
+table_5,Table 5,Full exhibit,as_deposited,article_2017,,,,,,,,,blocked,,No author code or survey deposit located.
+table_5,Table 5,Selected printed cells only,published_only,article_2017,reproduction/inventory.R,./reproduction/run.sh,,,,,,,not_attempted,reproduction/published/priebe-tests.csv,Transcribed for arithmetic checks. Underlying models not rerun.
+table_6,Table 6,Full exhibit,as_deposited,article_2017,,,,,,,,,blocked,,No author code or survey deposit located.
+table_6,Table 6,Selected printed cells only,published_only,article_2017,reproduction/inventory.R,./reproduction/run.sh,,,,,,,not_attempted,reproduction/published/priebe-water.csv,Transcribed for arithmetic checks. Underlying models not rerun.
+table_a1,Table A1,Full exhibit,as_deposited,article_2017,,,,,,,,,blocked,,No author code or survey deposit located.
+table_a1,Table A1,Full exhibit,published_only,article_2017,,,,,,,,,not_attempted,,
+table_a2,Table A2,Full exhibit,as_deposited,article_2017,,,,,,,,,blocked,,No author code or survey deposit located.
+table_a2,Table A2,Selected printed cells only,published_only,article_2017,reproduction/inventory.R,./reproduction/run.sh,,,,,,,not_attempted,reproduction/published/priebe-groups.csv,Transcribed for arithmetic checks. Underlying models not rerun.
