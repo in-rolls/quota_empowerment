@@ -46,3 +46,7 @@ for script in findings/*/check.R; do
   Rscript --vanilla "$script" || exit 1
 done
 ```
+
+### Bound village influence on voting and service gaps
+
+[The seven-point voting gap stays positive but can shrink to 0.23 percentage points under the most unfavorable deletion.](findings/f007_bounds/README.md) · [Issue 15](https://github.com/in-rolls/quota_empowerment/issues/15)
