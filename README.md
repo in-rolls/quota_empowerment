@@ -22,7 +22,7 @@ The [companion analysis](https://github.com/in-rolls/quota_village_services) use
 
 ### Open question
 
-[Two water outcomes](https://github.com/in-rolls/quota_empowerment/issues/12) · [PR 13](https://github.com/in-rolls/quota_empowerment/pull/13) · [Files](https://github.com/in-rolls/quota_empowerment/tree/f006_water/findings/f006_water)
+[Two water outcomes](https://github.com/in-rolls/quota_empowerment/issues/12) · [PR 13](https://github.com/in-rolls/quota_empowerment/pull/13) · [Files](findings/f006_water/README.md)
 
 Five identical estimates have four different significance markers. The regression output is needed to identify any transcription error.
 
